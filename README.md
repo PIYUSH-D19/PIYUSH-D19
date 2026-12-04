@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I am Piyush Das!
 
-<!--
-**PIYUSH-D19/PIYUSH-D19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram
+- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+- Interested in: Software Development, UI/UX & Web Technologies, and Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|------------|-----------------------------------------------------|
+| Languages | Python, Bash / Shell Scripting |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Figma |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+
+## Featured Projects
+
+- [Fire Drill Management & Safety System](https://github.com/PIYUSH-D19/fire-drill)
+  Automated fire-drill tracking, emergency evacuation workflow, and structured logging with Git
+
+## Currently Working On
+
+- First-year B.Tech CSE lab assignments, Python projects, and daily problem-solving habits
+
+## Connect With Me
+
+- LinkedIn : https://www.linkedin.com/in/piyush-das-b259bb430
+- Email : piyush78914@gmail.com
